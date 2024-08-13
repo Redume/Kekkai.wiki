@@ -2,8 +2,6 @@
 
 ### Database configuration
 
-- Data from the postgresql database is specified here
-
 `database.user` — Specifies the user where the database is located (For example, `Redume`. By default, `postgres`)
 
 `database.password` — Configuration from the database user
