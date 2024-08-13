@@ -26,7 +26,7 @@
 
 ### Setting up currency exchange rate collection
 
-`currency.chart.save_chart` — Save graphs as an image (true/false)
+`currency.chart.save` — Save graphs as an image (true/false)
 
 `currency.collecting.fiat`  — Save the exchange rate of the fiat currency (true/false)
 
