@@ -8,7 +8,7 @@ git clone https://github.com/Redume/Kekkai
 ```bash
 cd Kekkai
 ```
-4. Edit config files (`config_sample.yaml` & `.env-sample`)
+4. Edit config files (`config_sample.yaml` & `.env-sample`). More information about each value is written [here](https://github.com/Redume/Kekkai/wiki/Config)
 5. After editing, rename the config files by removing `-sample` in the name
 6. Launch Docker Compose
 ```
