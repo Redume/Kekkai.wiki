@@ -1,3 +1,4 @@
+## Docker
 1. Install Docker compose
 2. Clone the project repository
 ```bash
