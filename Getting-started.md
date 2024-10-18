@@ -40,7 +40,7 @@ pip3 install -r chart/requirements.txt
 There are all three services `MainService`, `Collect-currency`, `Chart`
 - `MainService` is an API for getting the exchange rate
 ```bash
-cd /server & node .
+cd server & node .
 ```
 - `Collect-Currency` is a service for collecting  and save the rate in a database
 ```bash
